@@ -24,7 +24,7 @@ PopupWindow {
     anchor.onAnchoring: {
         const p = bar.contentItem.mapFromItem(target, 0, 0);
         anchor.rect.x = p.x - r;
-        anchor.rect.y = bar.height;
+        anchor.rect.y = bar.height - 1;
         anchor.rect.width = target.width
         anchor.rect.height = 0;
     }
@@ -48,7 +48,7 @@ PopupWindow {
         y: root.open ? 0 : -height
 
         Behavior on y {
-           NumberAnimation { duration: 300; easing.type: Easing.OutExpo }
+           NumberAnimation { duration: 500; easing.type: Easing.OutExpo }
         }
 
         Rectangle {
