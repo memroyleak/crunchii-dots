@@ -15,6 +15,7 @@ Rectangle {
     color: Colors.widgetBgColor
 
     property string icon: ""
+    property bool leftAligned: false
 
     signal clicked()
 
@@ -28,6 +29,9 @@ Rectangle {
         id: row
         anchors.centerIn: parent
         spacing: 10
+
+        LayoutMirroring.enabled: root.leftAligned
+        LayoutMirroring.childrenInherit: true
 
         CText {
             id: label
