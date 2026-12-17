@@ -41,6 +41,7 @@ hl.monitor({
 --
 hl.on("hyprland.start", function()
 	hl.exec_cmd("quickshell & hyprpaper")
+	hl.exec_cmd("systemctl --user start hyprpolkitagent")
 end)
 
 -------------------------------
@@ -124,8 +125,6 @@ hl.config({
 		enabled = true,
 	},
 })
-
-
 
 -- See https://wiki.hypr.land/Configuring/Layouts/Dwindle-Layout/ for more
 hl.config({
